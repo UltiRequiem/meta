@@ -4,7 +4,6 @@ Describing the process of how I publish libraries to different ecosystems.
 
 Check [common/](./common/) for a more general guide.
 
-
 ## General
 
 Some things I want to have in common with all my packages.
