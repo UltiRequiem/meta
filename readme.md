@@ -4,7 +4,6 @@ Describing the process of how I publish libraries to different ecosystems.
 
 Check [common/](./common/) for a more general guide.
 
-[Discuss](https://ultirequiem.com/discord)
 
 ## General
 
