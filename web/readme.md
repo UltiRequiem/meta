@@ -7,7 +7,7 @@
 
 ### GH Pages 🐱
 
-https://todo.ultirequiem.com
+https://todo.ultirequiem.xyz
 
 ### Cloudflare Pages 👷‍♀️
 
